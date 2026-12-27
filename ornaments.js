@@ -1,0 +1,1 @@
+window.TREE_PRESETS = {"snowflake": "Снежинка", "star": "Звезда", "heart": "Сердце", "dove": "Голубь", "gift": "Подарок", "bells": "Колокольчики", "house": "Домик", "rabbit": "Зайчик", "moon": "Месяц", "bow": "Бант", "mandarin": "Мандарин", "fir": "Ёлочка"};
